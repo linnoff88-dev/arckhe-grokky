@@ -111,7 +111,7 @@ const MAX_AGENT_CHOICES: Array<SelectChoice<number>> = Array.from({ length: 8 },
 }));
 const THEME_CHOICES: Array<SelectChoice<AppSnapshot["settings"]["theme"]>> = [
   { value: "system", label: "Follow system", detail: "Match your operating system automatically" },
-  { value: "dark", label: "Dark", detail: "Grokky's cinematic workspace" },
+  { value: "dark", label: "Dark", detail: "Grokky's cARCKHÉtic workspace" },
   { value: "light", label: "Light", detail: "Bright, high-contrast workspace" },
 ];
 const SIGNAL_PALETTES: Array<{ id: AccentPalette; label: string; detail: string }> = [
