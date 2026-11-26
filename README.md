@@ -619,4 +619,4 @@ This public repository is `UNLICENSED`. Source availability does not grant permi
 
 ---
 
-Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - ARCKHÉe
