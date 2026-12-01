@@ -34,7 +34,7 @@ The OpenRouter key exists only in Electron's main process. The renderer sees a r
 1. `OPENROUTER_API_KEY` in the inherited process environment
 2. The env file path saved in Grokky settings
 3. The path in `GROKKY_OPENROUTER_ENV_FILE`
-4. `$HOME/.config/grokky/.env`
+4. `$HOME/.config/arckhe-grokky/.env`
 
 An env file may use plain, quoted, or exported syntax:
 

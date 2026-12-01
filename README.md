@@ -1,3 +1,5 @@
+[![arckhe-grokky — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-grokky/)
+
 <p align="center">
   <img src="build/icon-mascot.png" width="168" alt="Grokky mascot" />
 </p>
@@ -9,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/earlyaidopters/grokky/actions/workflows/verify.yml"><img alt="Verify" src="https://github.com/earlyaidopters/grokky/actions/workflows/verify.yml/badge.svg" /></a>
+  <a href="https://github.com/earlyaidopters/arckhe-grokky/actions/workflows/verify.yml"><img alt="Verify" src="https://github.com/earlyaidopters/arckhe-grokky/actions/workflows/verify.yml/badge.svg" /></a>
   <img alt="Repository visibility" src="https://img.shields.io/badge/repository-public-2ea44f?style=flat-square" />
   <img alt="Electron" src="https://img.shields.io/badge/Electron-43-47848f?style=flat-square&logo=electron&logoColor=white" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-6-3178c6?style=flat-square&logo=typescript&logoColor=white" />
@@ -169,7 +171,7 @@ The renderer, providers, persistence, workspace tools, web research, agent orche
 
 Packaged users do not need Node.js or npm. They only need credentials for at least one provider.
 
-1. Open the repository's [Verify workflow](https://github.com/earlyaidopters/grokky/actions/workflows/verify.yml).
+1. Open the repository's [Verify workflow](https://github.com/earlyaidopters/arckhe-grokky/actions/workflows/verify.yml).
 2. Open the newest green run on `main`.
 3. Download one artifact from the **Artifacts** section:
    - `Grokky-macOS-arm64`
@@ -309,9 +311,9 @@ Grokky uses the official [`@openrouter/sdk`](https://www.npmjs.com/package/@open
 Use any one of these sources, in priority order:
 
 1. `OPENROUTER_API_KEY` in the launching process
-2. An env file chosen in **Settings â†’ Session â†’ OpenRouter credential**
+2. An env file chosen in **Settings → Session → OpenRouter credential**
 3. `GROKKY_OPENROUTER_ENV_FILE` pointing to an env file
-4. `$HOME/.config/grokky/.env`
+4. `$HOME/.config/arckhe-grokky/.env`
 
 Example local file:
 
@@ -457,7 +459,7 @@ npm run runner -- \
   --port 4747
 ```
 
-The runner prints a one-time six-digit pairing code. In Grokky, open **Settings â†’ Computer access**, enter the private endpoint and code, then select the device.
+The runner prints a one-time six-digit pairing code. In Grokky, open **Settings → Computer access**, enter the private endpoint and code, then select the device.
 
 Add `--allow-write` only if the runner may accept workspace-write requests. Add `--allow-commands` only if it may accept the small command allowlist. Grokky's own conversation sandbox and capability policy still apply, creating two independent checks.
 
@@ -487,23 +489,23 @@ Grokky does not currently include an automatic updater. Download the newest arti
 
 ```text
 grokky/
-â”œâ”€â”€ .github/workflows/verify.yml       macOS and Windows CI and package gate
-â”œâ”€â”€ build/icon-mascot.png              active application icon
-â”œâ”€â”€ docs/
-â”‚   â”œâ”€â”€ ARCHITECTURE.md                process, data, and orchestration design
-â”‚   â”œâ”€â”€ CODEX-SDK.md                   Codex integration guide
-â”‚   â”œâ”€â”€ DEVELOPMENT.md                 development and release workflow
-â”‚   â”œâ”€â”€ OPENROUTER.md                  OpenRouter integration guide
-â”‚   â””â”€â”€ SECURITY.md                    threat model and privacy boundary
-â”œâ”€â”€ scripts/
-â”‚   â”œâ”€â”€ check-repository-hygiene.mjs   privacy and secret guard
-â”‚   â””â”€â”€ smoke-*.mjs                    credential-gated integration checks
-â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ main/                          trusted Electron process and providers
-â”‚   â”œâ”€â”€ preload/                       minimal typed IPC bridge
-â”‚   â”œâ”€â”€ renderer/                      React interface and custom design system
-â”‚   â””â”€â”€ shared/                        contracts and runtime validation
-â””â”€â”€ tests/                              deterministic and live integration tests
+├── .github/workflows/verify.yml       macOS and Windows CI and package gate
+├── build/icon-mascot.png              active application icon
+├── docs/
+│   ├── ARCHITECTURE.md                process, data, and orchestration design
+│   ├── CODEX-SDK.md                   Codex integration guide
+│   ├── DEVELOPMENT.md                 development and release workflow
+│   ├── OPENROUTER.md                  OpenRouter integration guide
+│   └── SECURITY.md                    threat model and privacy boundary
+├── scripts/
+│   ├── check-repository-hygiene.mjs   privacy and secret guard
+│   └── smoke-*.mjs                    credential-gated integration checks
+├── src/
+│   ├── main/                          trusted Electron process and providers
+│   ├── preload/                       minimal typed IPC bridge
+│   ├── renderer/                      React interface and custom design system
+│   └── shared/                        contracts and runtime validation
+└── tests/                              deterministic and live integration tests
 ```
 
 ## Build and package
@@ -547,13 +549,13 @@ CI performs this inspection before uploading either installer. A package is not 
 
 ## Troubleshooting
 
-### Codex shows â€œsign-in missingâ€
+### Codex shows “sign-in missing”
 
 Run `codex` in a terminal and complete the sign-in flow, then refresh provider status in Grokky. If you use `CODEX_HOME`, confirm the app and CLI point to the same directory.
 
-### OpenRouter shows â€œkey missingâ€
+### OpenRouter shows “key missing”
 
-Open **Settings â†’ Session â†’ OpenRouter credential** and choose a readable env file containing exactly one `OPENROUTER_API_KEY=...` entry. You can also launch Grokky with `OPENROUTER_API_KEY` or `GROKKY_OPENROUTER_ENV_FILE` set.
+Open **Settings → Session → OpenRouter credential** and choose a readable env file containing exactly one `OPENROUTER_API_KEY=...` entry. You can also launch Grokky with `OPENROUTER_API_KEY` or `GROKKY_OPENROUTER_ENV_FILE` set.
 
 ### Web research does not run
 
@@ -613,10 +615,6 @@ Grokky is an independent application built against public SDKs and documented pr
 
 ## Ownership
 
-Copyright Â© 2026 Early AI Dopters. All rights reserved.
+Copyright © 2026 Early AI Dopters. All rights reserved.
 
 This public repository is `UNLICENSED`. Source availability does not grant permission to copy, redistribute, sublicense, or republish the project without the repository owner's explicit authorization.
-
----
-
-Projeto adaptado da comunidade ARCKHÉ TDS - ARCKHÉe
