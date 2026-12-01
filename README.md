@@ -1,5 +1,3 @@
-**Idiomas:** [Português](README.pt.md)
-
 [![arckhe-grokky — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-grokky/)
 
 <p align="center">
